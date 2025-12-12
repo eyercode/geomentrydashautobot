@@ -1,0 +1,50 @@
+{
+    "geode": "4.0.0",
+    "gd": {
+        "win": "2.205",
+        "android": "2.205",
+        "mac": "2.205"
+    },
+    "id": "yourname.ai_music_layout_generator",
+    "name": "AI Music Layout Generator",
+    "version": "1.0.0",
+    "developer": "YourName",
+    "description": "Generates rhythm-synced level layouts from music files using AI analysis",
+    "repository": "https://github.com/yourname/ai-music-layout-generator",
+    "tags": ["editor", "utility", "music", "automation"],
+    "dependencies": [
+        {
+            "id": "geode.node-ids",
+            "version": ">=1.0.0"
+        }
+    ],
+    "settings": {
+        "beat_sensitivity": {
+            "name": "Beat Sensitivity",
+            "description": "Sensitivity to detect beats (0.1-1.0)",
+            "type": "float",
+            "default": 0.5,
+            "min": 0.1,
+            "max": 1.0
+        },
+        "layout_variety": {
+            "name": "Layout Variety",
+            "description": "How often to change gameplay mode",
+            "type": "float",
+            "default": 0.6,
+            "min": 0.1,
+            "max": 1.0
+        },
+        "difficulty_bias": {
+            "name": "Difficulty Bias",
+            "description": "Default difficulty level",
+            "type": "enum",
+            "default": "medium",
+            "options": {
+                "easy": "Easy",
+                "medium": "Medium",
+                "hard": "Hard"
+            }
+        }
+    }
+}
